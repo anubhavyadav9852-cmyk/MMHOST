@@ -3,7 +3,7 @@
    ===================================================== */
 const CONFIG = {
   // Put your permanent Discord invite here (the old one expired)
-  discord: "https://discord.gg/YOUR-INVITE-CODE",
+  discord: "https://discord.gg/VCkU5hHD66",
   panel: "https://mmhost.indevs.in/",
 
   // price: number in rupees, or null to show "Ask on Discord"
